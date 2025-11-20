@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Profile Card - Yvvonne Mthiyane</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #b4c7e4 100%);
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #profileCard {
+            background: white;
+            width: 350px;
+            margin: 0 auto;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: all 0.4s ease;
+            border: 2px solid #e0e0e0;
+        }
+
+        #profileCard.active-status {
+            background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+            border-color: #28a745;
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(40, 167, 69, 0.2);
+        }
+
+        #profileImage {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            border: 4px solid #ae20a5;
+            object-fit: cover;
+        }
+
+        #profileName {
+            color: #2c3e50;
+            margin: 10px 0;
+            font-size: 24px;
+            font-weight: 600;
+        }
+
+        #profileRole {
+            color: #ae20a5;
+            margin: 8px 0;
+            font-size: 18px;
+            font-weight: 500;
+        }
+
+        #profileBio {
+            color: #7f8c8d;
+            margin: 15px 0;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        .button-container {
+            margin-top: 25px;
+        }
+
+        button {
+            background: #ae20a5;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            margin: 8px 4px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(74, 134, 232, 0.2);
+        }
+
+        button:hover {
+            background: #ae20a5;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(74, 134, 232, 0.3);
+        }
+
+        button:active {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <div id="profileCard">
+        <img id="profileImage" src="images/owner.jpg" alt="Profile Image">
+        <h2 id="profileName">Yvvonne Mthiyane</h2>
+        <p id="profileRole">Frontend Developer</p>
+        <p id="profileBio">Passionate about creating beautiful and interactive web experiences.</p>
+        
+        <div class="button-container">
+            <button id="updateNameBtn">Update Name</button>
+            <button id="updateRoleBtn">Update Role</button>
+            <button id="toggleStatusBtn">Toggle Active Status</button>
+            <button id="changeImageBtn">Change Image</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
